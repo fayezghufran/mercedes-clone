@@ -1,0 +1,6 @@
+@import url(https://db.onlinewebfonts.com/c/06ca1e9118dc79821092f734573d232e?family=DaimlerCAC-Regular);
+@import "tailwindcss";
+
+.font-custom {
+    font-family: "DaimlerCAC-Regular";
+}
